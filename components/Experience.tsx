@@ -3,10 +3,10 @@ import { experiences } from "../data/experience";
 const PACIFIC_URL = "https://www.pacific.edu";
 
 const typeColors: Record<string, string> = {
-  startup: "bg-purple-500/10 text-purple-400 border-purple-500/20",
-  research: "bg-blue-500/10 text-blue-400 border-blue-500/20",
-  teaching: "bg-green-500/10 text-green-400 border-green-500/20",
-  internship: "bg-amber-500/10 text-amber-400 border-amber-500/20",
+  startup: "text-text-secondary",
+  research: "text-text-secondary",
+  teaching: "text-text-secondary",
+  internship: "text-text-secondary",
 };
 
 const typeLabels: Record<string, string> = {
@@ -56,7 +56,7 @@ export default function Experience() {
                         </p>
                       </div>
                       <span
-                        className={`text-xs px-2 py-1 rounded-lg border whitespace-nowrap flex-shrink-0 ${typeColors[exp.type]}`}
+                        className={`text-xs font-medium whitespace-nowrap flex-shrink-0 ${typeColors[exp.type]}`}
                       >
                         {typeLabels[exp.type]}
                       </span>

@@ -2,8 +2,8 @@ const PACIFIC_URL = "https://www.pacific.edu";
 
 const stats = [
   {
-    value: "Research",
-    label: "Graduate research roles",
+    value: "5×",
+    label: "Research Assistant",
     sub: "Pacific labs covering NLP, robotics, student wellness, Reddit/VADER workloads",
   },
   {

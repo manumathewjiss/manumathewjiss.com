@@ -28,10 +28,10 @@ const roles = [
 const highlights: { label: string; sub: ReactNode }[] = [
   { label: "Co-Founder", sub: "3 AI Startups" },
   {
-    label: "Research Assistant",
+    label: "5× Research Assistant",
     sub: (
       <>
-        Research at{" "}
+        at{" "}
         <a
           href={PACIFIC_URL}
           target="_blank"

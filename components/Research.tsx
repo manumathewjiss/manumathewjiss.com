@@ -3,15 +3,15 @@ import { research, type Research } from "../data/research";
 const typeConfig = {
   conference: {
     label: "Conference Paper",
-    color: "bg-accent/10 text-accent border-accent/20",
+    color: "text-text-secondary",
   },
   research: {
     label: "Research Project",
-    color: "bg-blue-500/10 text-blue-400 border-blue-400/20",
+    color: "text-text-secondary",
   },
   ongoing: {
     label: "Ongoing Research",
-    color: "bg-green-500/10 text-green-400 border-green-400/20",
+    color: "text-text-secondary",
   },
 };
 
@@ -42,10 +42,10 @@ function ResearchCard({ item }: { item: Research }) {
       <div className="pl-4">
         <div className="flex items-start justify-between gap-4 mb-3">
           <div className="flex flex-wrap items-center gap-2">
-            <span className={`text-xs px-2 py-0.5 rounded border font-semibold ${badge.color}`}>{badge.label}</span>
+            <span className={`text-xs font-medium ${badge.color}`}>{badge.label}</span>
             {item.conference && <span className="text-xs text-text-muted">{item.conference}</span>}
           </div>
-          <span className="text-xs text-accent bg-accent/10 border border-accent/20 px-2 py-1 rounded-lg flex-shrink-0">
+          <span className="text-xs text-text-muted flex-shrink-0">
             {item.date}
           </span>
         </div>
