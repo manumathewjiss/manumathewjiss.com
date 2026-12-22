@@ -30,7 +30,7 @@ export const research: Research[] = [
   },
   {
     id: 1,
-    title: "LIMFADD: LLM-Enabled Instagram Multi-Class Fake Account Detection Spring 2024",
+    title: "LIMFADD: LLM-Enabled Instagram Multi-Class Fake Account Detection",
     description:
       "Developed LIMFADD, an LLM-generated dataset for Instagram fake account detection enabling classification into real, spam, scam, and bot categories with 97% accuracy. Designed the data-collection and XAI-based validation pipeline; paper published at IEEE ISTAS 2025 with TechRxiv preprint.",
     conference: "IEEE ISTAS25",
@@ -61,6 +61,15 @@ export const research: Research[] = [
     tags: ["XGBoost", "LIME", "Sentiment", "Toxicity", "Authenticity", "Social Media"],
   },
   {
+    id: 8,
+    title: "Distinguishing Technical Problem Solving and General Discontent in Reddit Software Update Discussions",
+    description: "Compared rules, TF-IDF/Naive Bayes, and transformer classifiers, with model error and class-wise analysis.",
+    conference: "IEEE ICMLA 2026 (accepted)",
+    date: "2026",
+    type: "conference",
+    tags: ["Python", "NLP", "Classification"],
+  },
+  {
     id: 3,
     title: "Purpose and Sentiment in Reddit Software-Update Discussions",
     description:
@@ -77,10 +86,9 @@ export const research: Research[] = [
   },
   {
     id: 4,
-    title: "AI-Driven Perception Stack for F1TENTH Autonomous Racing",
-    description:
-      "Hands-on autonomy track with Dr. Dongbin Lee on NVIDIA Jetson Orin Nano and ROS 2 Humble: fused LiDAR and ZED stereo streams, waypoint following, reactive obstacle resets, CUDA-aware Docker deployments, and regression-grade ROS bags. Update: layered in SignSight, a template-guided vision-language framework blending CLIP-style semantic cues with geometric sign templates so traffic-sign hypotheses stay stable at racing speeds. The integrated Jetson-centric study is undergoing peer review for a CVPR 2026 submission on OpenReview while F1TENTH experimentation continues for classroom demos.",
-    conference: "CVPR 2026 (under review)",
+    title: "Template-Guided Vision–Language Modeling Towards Resilient Traffic Sign Recognition for Autonomous Vehicles",
+    description: "Contributed to SignSight, a CLIP-based system using visual templates and text prompts to recognize manipulated traffic signs. Manuscript under review at Computer Vision and Image Understanding (CVIU).",
+    conference: "CVIU (under review)",
     date: "August 2025 – Present",
     type: "ongoing",
     advisor: "Dr. Dongbin Lee, University of the Pacific",
@@ -94,8 +102,8 @@ export const research: Research[] = [
     id: 5,
     title: "AIMoodDiary: Hybrid Emotion Inference for Reflective Journaling and Mood Analytics",
     description:
-      "Built an end-to-end affective journaling system integrating transformer-based emotion classification, constrained LLM diary generation, and longitudinal mood analytics. A deployed RoBERTa 3-class model reaches 74.6% accuracy and 74.4% macro-F1 on a balanced GoEmotions split (n = 5,421). The diary pipeline combines user keywords and generated text via 72/28 weighted fusion with lexical calibration, evaluated through a five-configuration ablation and fusion-weight sensitivity analysis. Deployed as a live, non-clinical reflective wellness platform; submitted to IEEE ICMLA 2026.",
-    conference: "IEEE ICMLA 2026 (under review)",
+      "Built an end-to-end affective journaling system integrating transformer-based emotion classification, constrained LLM diary generation, and longitudinal mood analytics. A deployed RoBERTa 3-class model reaches 74.6% accuracy and 74.4% macro-F1 on a balanced GoEmotions split (n = 5,421). The diary pipeline combines user keywords and generated text via 72/28 weighted fusion with lexical calibration, evaluated through a five-configuration ablation and fusion-weight sensitivity analysis. Deployed as a live, non-clinical reflective wellness platform; accepted at IEEE ICMLA 2026.",
+    conference: "IEEE ICMLA 2026 (accepted)",
     date: "2025 – Present",
     type: "ongoing",
     link: "https://www.aimooddiary.com",

@@ -5,13 +5,13 @@ const skillCategories = [
       "TensorFlow", "PyTorch", "Scikit-learn", "HuggingFace",
       "LLMs", "Claude", "RAG", "NLP", "RoBERTa", "BERTweet", "BART",
       "YOLOv5", "ResNet-50", "XGBoost", "SHAP", "LIME", "OpenAI API",
-      "Gemini API", "Qwen", "LoRA", "FAISS", "LangChain", "Voyage AI", "Whisper", "pgvector", "Zero-Shot Learning", "Sentiment Analysis",
+      "Gemini API", "Qwen", "LoRA", "FAISS", "LangChain", "Voyage AI", "Whisper", "CrisperWhisper", "WavLM", "Pasketti", "BM25", "pgvector", "Zero-Shot Learning", "Sentiment Analysis",
     ],
   },
   {
     title: "Programming Languages",
     skills: [
-      "Python", "TypeScript", "JavaScript", "C++", "Swift",
+      "Python", "Java", "TypeScript", "JavaScript", "C++", "Swift",
       "SQL", "MATLAB", "Bash/Shell", "HTML", "CSS",
     ],
   },
@@ -19,7 +19,7 @@ const skillCategories = [
     title: "Backend & Frameworks",
     skills: [
       "FastAPI", "Flask", "Node.js", "Express.js", "Next.js",
-      "Fastify", "REST APIs", "Streamlit", "AWS Lambda",
+      "Fastify", "Spring Boot", "LangGraph", "n8n", "Pydantic", "OAuth", "REST APIs", "Streamlit", "AWS Lambda",
     ],
   },
   {

@@ -63,9 +63,9 @@ export const projects: Project[] = [
     highlights: ["Three-model consensus analysis", "Reddit, news, social, and market data", "Analysis history and momentum rankings", "Flask API and React dashboard"],
   },
   {
-    id: 11, title: "MealMuse — AI Recipe Companion", category: "AI / iOS",
+    id: 11, title: "Meal Muse — AI Recipe Companion", category: "AI / iOS",
     description: "An iOS recipe app that turns a request or ingredients into guided recipes with voice-friendly cooking steps.",
-    longDescription: "MealMuse uses a SwiftUI app and TypeScript API to create structured recipes. It supports text and voice input, spoken steps, sign-in, onboarding, and cooking preferences.",
+    longDescription: "Meal Muse uses a SwiftUI app and TypeScript API to create structured recipes. It supports text and voice input, spoken steps, sign-in, onboarding, and cooking preferences.",
     tech: ["Swift", "SwiftUI", "Apple Speech", "Node.js", "TypeScript", "Fastify", "Prisma", "PostgreSQL", "OpenAI", "Fly.io"],
     demo: "https://apps.apple.com/us/app/meal-muse-recipes/id6757258154", demoLabel: "View on App Store",
     highlights: ["Native iOS cooking flow", "Voice input and spoken steps", "Profiles and dietary preferences", "TypeScript API and PostgreSQL"],

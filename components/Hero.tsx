@@ -20,8 +20,8 @@ const practicedTitlesRow2 = [
 
 const roles = [
   "AI Engineer",
-  "ML Researcher",
-  "Full-Stack Developer",
+  "Research Engineer",
+  "Software Engineer",
   "GenAI Builder",
 ];
 
@@ -31,7 +31,7 @@ const highlights: { label: string; sub: ReactNode }[] = [
     label: "Research Assistant",
     sub: (
       <>
-        x5 at{" "}
+        Research at{" "}
         <a
           href={PACIFIC_URL}
           target="_blank"
@@ -184,7 +184,7 @@ export default function Hero() {
                 />
               </svg>
             </button>
-            <a href="/manu-mathew-jiss-resume-v5.pdf" download className="btn-outline">
+            <a href="/manu-mathew-jiss-resume-v6.pdf" download className="btn-outline">
               Download Résumé
               <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />

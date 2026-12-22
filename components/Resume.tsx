@@ -1,4 +1,4 @@
-const RESUME_PDF = "/manu-mathew-jiss-resume-v5.pdf";
+const RESUME_PDF = "/manu-mathew-jiss-resume-v6.pdf";
 
 export default function Resume() {
   return (

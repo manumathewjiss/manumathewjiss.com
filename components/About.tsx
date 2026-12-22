@@ -2,7 +2,7 @@ const PACIFIC_URL = "https://www.pacific.edu";
 
 const stats = [
   {
-    value: "5x",
+    value: "Research",
     label: "Graduate research roles",
     sub: "Pacific labs covering NLP, robotics, student wellness, Reddit/VADER workloads",
   },
@@ -12,14 +12,14 @@ const stats = [
     sub: "AI products, language tools, robotics, data systems, and computer vision",
   },
   {
-    value: "2",
+    value: "IEEE",
     label: "Peer-reviewed research",
-    sub: "IEEE ISTAS25 (LIMFADD); IEEE SMC 2026 (three-phase NLP)",
+    sub: "ISTAS 2025, SMC 2026, and two accepted ICMLA 2026 papers",
   },
   {
     value: "3",
     label: "Live AI products",
-    sub: "WhatToBuy, Stock Crusher, and MealMuse",
+    sub: "WhatToBuy, Stock Crusher, and Meal Muse",
   },
 ];
 
@@ -29,7 +29,7 @@ const education = [
     school: "University of the Pacific",
     schoolUrl: PACIFIC_URL,
     location: "Stockton, CA",
-    year: "Spring 2026",
+    year: "May 2026",
     focus: "Machine Learning, Generative AI, AI Systems",
   },
   {
@@ -92,7 +92,7 @@ export default function About() {
                 >
                   Stock Crusher
                 </a>
-                , a GenAI trading platform, to launching{" "}
+                , an AI-assisted financial research platform, to launching{" "}
                 <a
                   href="https://apps.apple.com/us/app/meal-muse-recipes/id6757258154"
                   target="_blank"
@@ -112,7 +112,7 @@ export default function About() {
                 <span className="text-white font-medium">
                   Graduate Research Assistant
                 </span>{" "}
-                across three labs simultaneously and as a{" "}
+                across university research labs and as a{" "}
                 <span className="text-white font-medium">
                   Teaching Assistant
                 </span>{" "}
