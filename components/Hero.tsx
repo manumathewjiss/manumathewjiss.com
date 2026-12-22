@@ -241,7 +241,7 @@ export default function Hero() {
             <div className="relative w-64 h-64 md:w-80 md:h-80 rounded-full border-2 border-accent/30 p-1">
               <div className="w-full h-full rounded-full border border-accent/20 overflow-hidden bg-bg-card">
                 <img
-                  src="/profile.jpg"
+                  src="/profile-2026.jpg"
                   alt="Manu Mathew Jiss"
                   className="w-full h-full object-cover object-center"
                 />
